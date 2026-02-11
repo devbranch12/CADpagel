@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Source Control and Git Guide</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            background: #fff;
+            padding: 2rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        code {
+            background-color: #eee;
+            padding: 0.2rem 0.4rem;
+            border-radius: 3px;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        pre {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 1rem;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+        .concept {
+            margin-bottom: 1.5rem;
+            border-left: 4px solid #3498db;
+            padding-left: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Source Control & Git</h1>
+    </header>
+    <div class="container">
+        <h2>What is Source Control?</h2>
+        <p>Source control, also known as version control, is the practice of tracking and managing changes to software code. It allows multiple developers to work on the same codebase simultaneously without conflicts and provides a history of every change made.</p>
+        
+        <h2>Why Git?</h2>
+        <p>Git is a distributed version control system, meaning every developer's working copy of the code is also a repository that can contain the full history of all changes. It is the most widely used modern version control system in the world.</p>
+
+        <h2>Key Concepts</h2>
+        <div class="concept">
+            <h3>Repository (Repo)</h3>
+            <p>A storage space where your project lives. It can be local (on your computer) or remote (on a server like GitHub).</p>
+        </div>
+        <div class="concept">
+            <h3>Commit</h3>
+            <p>A snapshot of your project's state at a specific point in time. Think of it as a "save point" in a game.</p>
+        </div>
+        <div class="concept">
+            <h3>Branching</h3>
+            <p>Creating a separate line of development. This lets you work on features or fixes in isolation before merging them back to the main project.</p>
+        </div>
+
+        <h2>Common Git Commands</h2>
+        <pre>
+# Initialize a new Git repository
+git init
+
+# Check the status of your files
+git status
+
+# Stage a file for the consecutive commit
+git add index.html
+
+# Commit your staged content as a new snapshot
+git commit -m "Initial commit"
+
+# View the commit history
+git log
+        </pre>
+    </div>
+</body>
+</html>
